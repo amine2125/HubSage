@@ -11,7 +11,7 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "test:e2e": "playwright test",
-    "worker": "cross-env NODE_OPTIONS=\"--loader ts-node/esm --no-warnings\" node src/workers/ingestion-worker.ts",
+    "worker": "cross-env NODE_OPTIONS=\"--loader ts-node/esm --no-warnings\" node src/server/workers/ingestion-worker.ts",
     "start": "next start",
     "start:all": "concurrently \"next start\" \"npm run worker\""
   },
@@ -39,7 +39,7 @@
     "next": "^16.2.6",
     "next-auth": "^4.24.14",
     "octokit": "^5.0.5",
-    "openai": "^6.37.0",
+    "openai": "^4.104.0",
     "postgres": "^3.4.9",
     "react": "^19.2.6",
     "react-dom": "^19.2.6",
@@ -48,7 +48,7 @@
     "remark-gfm": "^4.0.1",
     "tailwind-merge": "^3.6.0",
     "vitest": "^4.1.6",
-    "zod": "^4.4.3",
+    "zod": "^3.25.76",
     "zod-to-json-schema": "^3.25.2"
   },
   "devDependencies": {

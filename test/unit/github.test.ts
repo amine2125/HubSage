@@ -1,5 +1,5 @@
 import { describe, it, expect, vi } from 'vitest';
-import { GitHubService } from '@/services/github';
+import { GitHubService } from '@/server/services/github';
 
 // Mock Octokit
 vi.mock('octokit', () => {

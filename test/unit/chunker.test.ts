@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { CodeChunker } from '@/services/chunker';
+import { CodeChunker } from '@/server/services/chunker';
 
 describe('CodeChunker', () => {
   const chunker = new CodeChunker();

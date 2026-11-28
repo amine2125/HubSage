@@ -1,5 +1,5 @@
 ﻿import { OpenAIStream, StreamingTextResponse } from 'ai';
-import { QueryEngine } from '@/services/query-engine';
+import { QueryEngine } from '@/server/services/query-engine';
 
 const queryEngine = new QueryEngine();
 

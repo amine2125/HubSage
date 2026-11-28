@@ -1,5 +1,5 @@
 import { describe, it, expect, vi } from 'vitest';
-import { VectorStore } from '@/services/vector-store';
+import { VectorStore } from '@/server/services/vector-store';
 
 vi.mock('postgres', () => {
   const mockSql = vi.fn().mockResolvedValue([]);
