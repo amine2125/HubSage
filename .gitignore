@@ -1,19 +1,12 @@
-# dependencies
 /node_modules
-
-# testing
+/.next/
+/out/
+/coverage
 /playwright-report
 /test-results
-
-# next.js
-/.next/
-
-# debug
 npm-debug.log*
-
-# local env files
 .env
-
-# typescript
+.env*.local
 *.tsbuildinfo
 next-env.d.ts
+.DS_Store

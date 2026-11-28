@@ -1,6 +1,8 @@
-import NextAuth from "next-auth";
-import { authOptions } from "@/lib/auth";
+import NextAuth from 'next-auth';
+import { authOptions } from '@/server/auth';
 
-const handler = NextAuth(authOptions);
+function handle(req: Request, ctx: { params: Promise<{ nextauth: string[] }> }) {
+  return NextAuth(authOptions())(req, ctx);
+}
 
-export { handler as GET, handler as POST };
+export { handle as GET, handle as POST };
